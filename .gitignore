@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual envs
+venv/
+env/
+
+# Database files
+*.db
+
+# Uploads
+uploads/
+backend/uploads/
+python-desktop/uploads/
+
+# System files
+.DS_Store
+
+
